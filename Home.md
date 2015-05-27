@@ -11,6 +11,7 @@ It's a library, mainly intended for use with [ApprovalTests](http://approvaltest
     output.WrapLine("The number of trees is {0}", _data.Length);
     output.WriteLine();
     output.FormatTable(_data);
+
 ```
 
 Giving:
@@ -46,13 +47,13 @@ Yew      Yew is a species of tree growing to a height of 20 metres.             
 ```
 In the example, ```_data``` is a collection of tree objects:
 
-'''
+```
     class Tree
     {
         public string Name { get; set; }
         public string Description { get; set; }
         public int HeightInMetres { get; set; }
     }
-'''
+```
 
 That's just a taster. More details see [here]().
