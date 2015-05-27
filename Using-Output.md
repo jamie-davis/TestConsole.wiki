@@ -95,3 +95,5 @@ Columns are sized automatically by examining the data and attempting to work out
 	                       String: IIIIIIIII
 
 In this example, ```Output``` has been unable to fit the data in columns. The first 3 columns are formatted normally, but the rest of the data has been stacked in the last column.
+
+Automatic formatting is all well and good, but if you need more control, you can use [[AsReport|as-report]].
