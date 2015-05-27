@@ -1,4 +1,3 @@
-##Using Output
 The features of the console are delivered using the ```Output``` object, which provides a number of methods for producing output, and the ```Report``` property which assembles all of the output into a string.
 
 The intention of writing this library was to provide an easy way for unit tests to nicely format large amounts of text that could be fed to [ApprovalTests](http://approvaltests.com/).
