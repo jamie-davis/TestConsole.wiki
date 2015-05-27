@@ -53,4 +53,4 @@ In the example, ```_data``` is a collection of tree objects:
     }
 ```
 
-That's just a taster. More details see [here]().
+More details see [here]().
