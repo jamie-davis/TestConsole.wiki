@@ -6,12 +6,9 @@ It's a library, mainly intended for use with [ApprovalTests](http://approvaltest
 ##For example:
 ```
     var output = new Output();
-
-    //Act (runs all methods on Output)
     output.WrapLine("The number of trees is {0}", _data.Length);
     output.WriteLine();
     output.FormatTable(_data);
-
 ```
 
 Giving:
