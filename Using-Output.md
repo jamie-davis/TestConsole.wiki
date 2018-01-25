@@ -22,10 +22,10 @@ Here's an example:
     }
 ```
 
-####Displaying Text
+#### Displaying Text
 ```Output``` supports ```Write``` and ```WriteLine``` functionality, which acts like the static ```Console``` object methods of the same name. In addition, ```Output``` also provides word wrapping based on the buffer width through ```Wrap``` and ```WrapLine```.
 
-####Tabular data
+#### Tabular data
 ```Output``` is able to automatically format data in columns. For example:
 
     var data = Enumerable.Range(0, 10)
