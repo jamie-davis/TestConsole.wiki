@@ -1,9 +1,9 @@
-#TestConsole
+# TestConsole
 
-##What is it?
+## What is it?
 It's a library, mainly intended for use with [ApprovalTests](http://approvaltests.com/), that lets you generate very complex output to a text buffer which you can extract as a string and "approve".
 
-##For example:
+## For example:
 ```
     var output = new Output();
     output.WrapLine("The number of trees is {0}", _data.Length);
