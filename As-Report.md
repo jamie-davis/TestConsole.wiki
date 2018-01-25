@@ -152,7 +152,7 @@ In this case, we are setting the column heading, as before - ```.Heading("Length
 	PFRO.log                 C:\Windows     21.6
 	Professional.xml         C:\Windows     35.4
 
-###ColumnConfig
+### ColumnConfig
 This is the object that allows column formatting parameters to be specified. You can see in the example above that columns are configured using a fluent interface:
 
 	cc.Heading("Length (KiB)")
@@ -173,7 +173,7 @@ The following configuration options are available:
 |```.MaxWidth(int n)```|Specifies the maximum width for the column.|
 |```.ProportionalWidth(double)```|Specifies that the column should share the spare space on the line with any other ```ProportionalWidth``` columns. The other columns will be made as compact as possible.|
 
-###Nested Reports
+### Nested Reports
 It is possible to nest reports. For example:
 
     var dirs = Directory.EnumerateDirectories("C:\\Dev")
