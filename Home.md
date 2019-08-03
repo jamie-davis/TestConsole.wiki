@@ -11,7 +11,7 @@ It's a library, mainly intended for use with [ApprovalTests](http://approvaltest
     output.FormatTable(_data);
 ```
 
-Giving:
+Giving (via ```output.Report```):
 
 ```
 The number of trees is 17                                                                      
@@ -44,7 +44,7 @@ Yew      Yew is a species of tree growing to a height of 20 metres.             
 ```
 In the example, ```_data``` is a collection of tree objects:
 
-```
+```c#
     class Tree
     {
         public string Name { get; set; }
