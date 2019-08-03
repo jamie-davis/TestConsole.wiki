@@ -1,7 +1,7 @@
 # TestConsole
 
 ## What is it?
-It's a library, mainly intended for use with [ApprovalTests](http://approvaltests.com/), that lets you generate very complex output to a text buffer which you can extract as a string and "approve".
+It's a library that lets you generate very complex output to a text buffer which you can extract as a string and "approve".
 
 ## For example:
 ```c#
@@ -52,5 +52,7 @@ In the example, ```_data``` is a collection of tree objects:
         public int HeightInMetres { get; set; }
     }
 ```
+
+This output can be verified using ```output.Report.Verify();``` which will compare it to a previously "approved" version.
 
 More details see [[here|using-output]].
