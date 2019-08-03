@@ -8,7 +8,7 @@ This method will work on any string, and it will carry out the following steps:
 
 - It will compare the two files, and fail the test if they do not match.
 
-In the event that the files are not identical, the library will attempt to run a file compare utility to show you the issue. It will only run a utility if one is configured, so on a build server, no attempt would be made to run anything (unless you configured one on the build server, but that would be illogical).
+In the event that the files are not identical, the library will attempt to run a file compare utility to show you the issue. It will only run a utility if one is [[configured|Configuring-Reporters]], so on a build server, no attempt would be made to run anything (unless you configured one on the build server, but that would be illogical).
 
 This gives a very satisfying workflow, in that as you work on the code, and run your unit test, you get a nice clear and easy to interpret result, and depending on the compare utility, a simple way to "approve" the new output so that the test will pass next time. Even a large result text can be easy to verify because the library allows the data to be formatted for you to read, rather than only in a way only the computer can enjoy.
 
