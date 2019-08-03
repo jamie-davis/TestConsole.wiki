@@ -19,7 +19,7 @@ If you want to use a different file compare tool you can add your own by impleme
     }
 ```
 
-- The ```[ApprovalsReporter("winmerge")]``` attribute provides the name for the .testconsole file. 
+- The ```[ApprovalsReporter("winmerge")]``` attribute provides the name to be used in the .testconsole file. 
 
 - The ```FileName``` property provides the name of the executable that should be run.
 
