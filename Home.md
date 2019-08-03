@@ -4,7 +4,7 @@
 It's a library, mainly intended for use with [ApprovalTests](http://approvaltests.com/), that lets you generate very complex output to a text buffer which you can extract as a string and "approve".
 
 ## For example:
-```
+```c#
     var output = new Output();
     output.WrapLine("The number of trees is {0}", _data.Length);
     output.WriteLine();
